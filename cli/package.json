@@ -1,0 +1,12 @@
+{
+  "name": "resumify-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "resumify": "./bin.js"
+  },
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.4.1"
+  }
+}

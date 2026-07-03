@@ -1,0 +1,15 @@
+{
+  "name": "resumify-root",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "cli"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "start:backend": "npm --prefix backend start",
+    "start:frontend": "npm --prefix frontend run dev",
+    "start:cli": "node cli/bin.js"
+  }
+}
